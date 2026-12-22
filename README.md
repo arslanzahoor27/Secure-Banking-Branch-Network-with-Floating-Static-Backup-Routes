@@ -4,7 +4,8 @@ A multi-branch banking network simulation built in **Cisco Packet Tracer** conne
 
 ## Network Topology
 
-![Network Topology](topology.png)
+<img width="1600" height="633" alt="image" src="https://github.com/user-attachments/assets/5aab66c0-c10f-43bf-9430-33255f39757e" />
+
 
 * **Architecture:** Hub-and-spoke topology centered at `R-Lahore`
 * **WAN Links:** 4 serial point-to-point links (1 Primary + 1 Backup per branch)
