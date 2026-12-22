@@ -1,4 +1,4 @@
-# Secure Banking Branch Network with Floating Static Backup Routes
+# Secure Banking Branch Network with Floating Static Backup Routes.
 
 A multi-branch banking network simulation built in **Cisco Packet Tracer** connecting a central Head Office (Lahore) with two regional branches (Mandi Bahauddin and Gujrat) using redundant serial WAN links, VLAN segmentation, and Access Control Lists.
 
